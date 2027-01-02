@@ -1172,6 +1172,7 @@ const SPY={
 
 
 
+
 };
 const QQQ={
   "2026-01-07":624.02,
@@ -1423,6 +1424,7 @@ const QQQ={
   "2026-12-29":674.72,
   "2026-12-30":669.63,
   "2026-12-31":662.52
+
 
 
 
@@ -1943,7 +1945,8 @@ const SK={
     "2026-12-29":141.85,
     "2026-12-30":140.11,
     "2026-12-31":136.67,
-    "2027-01-01":134.85
+    "2027-01-01":134.85,
+    "2027-01-02":134.85
   },
   CVX:{
     "2026-01-07":155.20,
@@ -2830,7 +2833,8 @@ const SK={
     "2026-12-29":274.04,
     "2026-12-30":273.99,
     "2026-12-31":271.84,
-    "2027-01-01":270.02
+    "2027-01-01":270.02,
+    "2027-01-02":270.02
   },
   MU:{
     "2026-01-07":339.55,
@@ -3074,7 +3078,8 @@ const SK={
     "2026-12-29":746.26,
     "2026-12-30":712.35,
     "2026-12-31":698.22,
-    "2027-01-01":680.03
+    "2027-01-01":680.03,
+    "2027-01-02":680.03
   },
   SPOT:{
     "2026-01-07":569.62,
@@ -3410,7 +3415,8 @@ const SK={
     "2026-12-29":93.86,
     "2026-12-30":91.11,
     "2026-12-31":88.20,
-    "2027-01-01":85.94
+    "2027-01-01":85.94,
+    "2027-01-02":85.94
   },
   EWY:{
     "2026-01-07":107.03,
@@ -3746,7 +3752,8 @@ const SK={
     "2026-12-29":187.58,
     "2026-12-30":183.45,
     "2026-12-31":180.58,
-    "2027-01-01":176.13
+    "2027-01-01":176.13,
+    "2027-01-02":176.13
   },
   VIAV:{
     "2026-01-07":18.54,
@@ -4345,7 +4352,8 @@ const SK={
     "2026-12-29":259.28,
     "2026-12-30":263.13,
     "2026-12-31":272.10,
-    "2027-01-01":269.57
+    "2027-01-01":269.57,
+    "2027-01-02":269.57
   },
   MSFT:{
     "2026-01-07":483.47,
@@ -4588,7 +4596,8 @@ const SK={
     "2026-12-29":463.73,
     "2026-12-30":461.84,
     "2026-12-31":462.17,
-    "2027-01-01":457.31
+    "2027-01-01":457.31,
+    "2027-01-02":457.31
   },
   COHR:{
     "2026-01-07":191.62,
@@ -4832,7 +4841,8 @@ const SK={
     "2026-12-29":252.00,
     "2026-12-30":248.20,
     "2026-12-31":244.52,
-    "2027-01-01":239.46
+    "2027-01-01":239.46,
+    "2027-01-02":239.46
   },
   PENG:{
     "2026-01-07":18.58,
@@ -5076,7 +5086,8 @@ const SK={
     "2026-12-29":39.13,
     "2026-12-30":38.37,
     "2026-12-31":37.14,
-    "2027-01-01":36.10
+    "2027-01-01":36.10,
+    "2027-01-02":36.10
   },
   NOW:{
     "2026-01-07":150.90,
@@ -5342,7 +5353,8 @@ const SK={
     "2026-12-29":404.12,
     "2026-12-30":397.98,
     "2026-12-31":393.69,
-    "2027-01-01":386.85
+    "2027-01-01":386.85,
+    "2027-01-02":386.85
   },
   APLD:{
   "2026-05-28":48.98,
@@ -5489,7 +5501,8 @@ const SK={
     "2026-12-29":11.91,
     "2026-12-30":11.69,
     "2026-12-31":10.94,
-    "2027-01-01":10.71
+    "2027-01-01":10.71,
+    "2027-01-02":10.71
 },
   AAOI:{
   "2026-06-01":159.06,
@@ -5634,7 +5647,8 @@ const SK={
     "2026-12-29":31.85,
     "2026-12-30":30.82,
     "2026-12-31":30.10,
-    "2027-01-01":29.13
+    "2027-01-01":29.13,
+    "2027-01-02":29.13
 },
     TSM:{
   "2026-06-01":423.74,
@@ -5831,7 +5845,8 @@ const SK={
     "2026-12-29":161.91,
     "2026-12-30":159.62,
     "2026-12-31":157.96,
-    "2027-01-01":155.54
+    "2027-01-01":155.54,
+    "2027-01-02":155.54
 },  SOXL:{
     "2026-07-07":165.28,
     "2026-07-08":174.87,
@@ -5925,7 +5940,7 @@ const DAYS = tradingDays("2026-01-07", AUTO_END_DATE);
   // ── EARNINGS CALENDAR (refreshed via Alpha Vantage) ──────────────────────────
 const EARNINGS=[{"symbol":"PENG","date":"2027-03-30","epsEstimate":1.1188},{"symbol":"MU","date":"2027-03-16","epsEstimate":44.8094}];
 // ── NEWS & SENTIMENT (refreshed via Alpha Vantage) ───────────────────────────
-const NEWS={"NVDA":{"articles":[{"headline":"Why Savara Stock Flatlined on Thursday","url":"https://finnhub.io/api/news?id=89402d87e59efe0ef9b250f4a7dda1f18017ae263796c24bf30c6d0344a6a34d","source":"Yahoo"},{"headline":"SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?","url":"https://finnhub.io/api/news?id=6a58ff03d32a44b8ebc68b39aad06f0f003f05f522fed4a073ac86e6e1b9aa32","source":"Yahoo"},{"headline":"Prediction: Nvidia Stock Will Trade at This Price by the End of 2027","url":"https://finnhub.io/api/news?id=1bc0c4ba0a77ebd6f87cd70577670d046bbbd8c554cbce06e6dd522eaa801e9d","source":"Yahoo"}],"sentiment":"neutral"},"AMZN":{"articles":[{"headline":"Amazon.com (AMZN) Starts Delivery Robot Trials In Austin","url":"https://finnhub.io/api/news?id=d7e07d4ea7a9df6bfbaefdf33ed2bd274b7e0eb6527f66507e7e4a8f9fd77331","source":"Yahoo"},{"headline":"Is Corning (GLW) Undervalued As AI Data Center Deals Lift Its Growth Story?","url":"https://finnhub.io/api/news?id=3041b45a1712c646d56743da1d9e8185c213fcf1611643cc317b94f7c4cbd03b","source":"Yahoo"},{"headline":"3 Tech Giants to Buy in January and Hold for 20 Years","url":"https://finnhub.io/api/news?id=a2efef6a3666513cdcbc1d0a6d0b3d71763ab12fada44bf00d3aab3ba8dd63e9","source":"Yahoo"}],"sentiment":"neutral"},"VRT":{"articles":[{"headline":"Billionaire Daniel Sundheim’s Firm Increased Its Stake in This Little-Known AI Cooling Stock by 1,909%","url":"https://finnhub.io/api/news?id=d9e5db383e2166aaab42b1b8ef571d827d5e48b8638c063545ad10604a545c81","source":"Yahoo"},{"headline":"Honeywell Technologies vs. Vertiv: Which Industrial Tech Stock Is a Better Buy for 2027?","url":"https://finnhub.io/api/news?id=cd0d0896042a0c8e2c79edc488042b6041862ef077636188083bdbc18617d53f","source":"Yahoo"},{"headline":"Why Vertiv Can Price Its Way Past Copper Duties","url":"https://finnhub.io/api/news?id=e0ed5a80651284475d734f0a7eb7c60ab4df73cef1376f07397d58502f0e03ac","source":"Yahoo"}],"sentiment":"neutral"},"MU":{"articles":[{"headline":"Unless US Buyers Replace China, Memory Could “End Up in a Down Cycle,” per Matt Bryson. Micron Isn’t Immune","url":"https://finnhub.io/api/news?id=499b3f2fcf9bd281929bb23541aba93da50f21c7c8f984f9c8d8a2403e862f18","source":"Yahoo"},{"headline":"Dow Slides 441 Points in Final Session of 2026: Stock Market Today","url":"https://finnhub.io/api/news?id=fb0ede2f8f48cdd8fba0fb1b12211bf54baf1e2508d11f6d0e66ac70ae20c842","source":"Yahoo"},{"headline":"SK Hynix Orders Another $7 Billion of ASML Machines, $15 Billion This Year. Micron’s Tight-Supply Story Just Got Harder","url":"https://finnhub.io/api/news?id=936ab9e814905a6c4f97a1685ac068c64ec842d79b25329c3ba7f7167b8b21f2","source":"Yahoo"}],"sentiment":"neutral"},"NBIS":{"articles":[{"headline":"Sharon AI Landed a $920 Million Deal and Oaktree Money. Why Is the Stock Down?","url":"https://finnhub.io/api/news?id=df93d328fd2ead4413613b3c5f398b2f89e4698d933204fd08a32b8454468292","source":"Yahoo"},{"headline":"Leopold Aschenbrenner Sold Every Nebius Share but Held $333 Million in Call Options at Sept. 30. It’s Down 63% Since","url":"https://finnhub.io/api/news?id=3ac13a39944c6247c284c4e3cfa7208e0e67f776930b5ba3a652aa3f05bb6810","source":"Yahoo"},{"headline":"FOMC Minutes Reveal Much About Where One Should Invest In The 2027 AI Economy","url":"https://finnhub.io/api/news?id=43c360e5a0e11b8c3fe997e09fc712bbe77a5bf205b36399402674d6a5ac9a3a","source":"SeekingAlpha"}],"sentiment":"neutral"},"MSFT":{"articles":[{"headline":"Foxit Provides Notice of Coordinated Cyberattack Affecting Foxit Systems","url":"https://finnhub.io/api/news?id=f5e7161ef5685d042809f8b5bf7915c540f6f816351fedb9562955997fd1a5b0","source":"Yahoo"},{"headline":"Microsoft (MSFT) Declines More Than Market: Some Information for Investors","url":"https://finnhub.io/api/news?id=22c87665810aea631734333df32e93145ae4187c70137df7fe4a5d743be05aa0","source":"Yahoo"},{"headline":"Opinion: “The Next Bailout” Will Be for Altman, Huang and Nadella, per Scott Galloway. Nvidia and Microsoft Holders Should Worry","url":"https://finnhub.io/api/news?id=d09dec551db2acfdcf56c83b1d5397a6a926eb53a4761446d884dde52a52f89e","source":"Yahoo"}],"sentiment":"neutral"},"CRWD":{"articles":[{"headline":"These Were the Hottest S&P 500 Stocks of 2026","url":"https://finnhub.io/api/news?id=d89fb6ae9b4cf89340bd7e8c97af292c4843e4eb9e4f714c5eb514eed6974af6","source":"Yahoo"},{"headline":"Cyber Budgets Are “Going to Double” Over the Next 2 or 3 Years, per Dan Ives. That’s Great News for Palo Alto","url":"https://finnhub.io/api/news?id=3a45347db529febbe55929c02e99527cac9dc9fae2fa65255e1fa314697f6956","source":"Yahoo"},{"headline":"Rubrik Stock Is Cheaper Than Palo Alto On Sales","url":"https://finnhub.io/api/news?id=89a0b5fb21eb35eb34c2bbeec919e56b5ab56cf6d8bc3cb50e9fcfa0a109c000","source":"Yahoo"}],"sentiment":"neutral"},"COHR":{"articles":[{"headline":"Applied Optoelectronics Falls 4% as It Sets a Shareholder Vote to Raise Its Authorized Share Count, Extending a 31% Monthly Slide","url":"https://finnhub.io/api/news?id=a795861584f57670ca4a0cb0dca8522490553fd45b60b81ef8502f92db0e34c2","source":"Yahoo"},{"headline":"Applied Optoelectronics Is Down 30% in a Month. What Will It Take to Get AAOI Stock Back to $42?","url":"https://finnhub.io/api/news?id=211ae4ac1ce4f188cac865d55c7cbf69728af2bffb6f9f274d2b56910ea85413","source":"Yahoo"},{"headline":"Lumentum Is Down 46% From Its October High. What Will It Take to Get Back to $1,100?","url":"https://finnhub.io/api/news?id=5daa253203a81ff47d6704cbfbbbc2822b4fae0c510e6b884fdd162d76405b1b","source":"Yahoo"}],"sentiment":"negative"},"PENG":{"articles":[{"headline":"Three growth stocks to watch in 2027","url":"https://finnhub.io/api/news?id=50a5af98b648eff5e290d51b113ec0673ca4a8d702f117b3f3ff98c6c37a9da4","source":"Yahoo"},{"headline":"Penguin Solutions Q1 Preview: Undervalued Nvidia Partner With Strong Backlogs","url":"https://finnhub.io/api/news?id=ae8ed4b830b2549951272fc7ed95a920f8f2405a49e49daeb59d5631b48cf9b2","source":"SeekingAlpha"},{"headline":"Penguin Solutions (PENG): Revenue Up 68% and a 104% Upside Target, Tied to the Memory Cycle","url":"https://finnhub.io/api/news?id=02ebc5c4383d70e734912edc29a1d151707a8ca1aa04237b188f0df64003e65d","source":"Yahoo"}],"sentiment":"neutral"},"AVGO":{"articles":[{"headline":"Broadcom Reportedly Agrees to Lend Oracle Up to $15.7 Billion for OpenAI’s Chips as Nvidia Pushes Back. That’s More OpenAI Risk for Broadcom","url":"https://finnhub.io/api/news?id=18c6b8e16d6e88466d57f6a6867c6fbd5dbe1da9de0bdd8368dee9e912979af9","source":"Yahoo"},{"headline":"Why Credo Technology Group Holding (CRDO) Is Getting Attention Today","url":"https://finnhub.io/api/news?id=24f1a541b221afe7b56fce79b53cb9fb4c6a55b95e0c6b3e5a4331149667af66","source":"Yahoo"},{"headline":"Broadcom (AVGO) Customers Face Up To Two Year Waits For AI Chips","url":"https://finnhub.io/api/news?id=fc2aa58ab83f4198e50e356ff5656b7bacba1b0e5df2de79e6b79494d50cfd03","source":"Yahoo"}],"sentiment":"neutral"},"APLD":{"articles":[{"headline":"Why Applied Digital's Real Test Is In January","url":"https://finnhub.io/api/news?id=266ee78019bb83abc25af3fb01ae6837d8c49173665d357df022d3a251fb9d28","source":"Yahoo"},{"headline":"Cheaper AI Hurts “Whoever Paid for the Data Centers,” ZeroHedge Says of Citadel Securities Analysis. CoreWeave Is First in Line","url":"https://finnhub.io/api/news?id=5a286def5b2de77407d2560b85425a1144f90de4201c8292b64ba361c8715b0f","source":"Yahoo"},{"headline":"‘I Have Considerable Skin in the Game,’ Says TeraWulf CEO Paul Prager After Selling 500,000 Shares. The Stock Is Down 18% in a Month","url":"https://finnhub.io/api/news?id=c79e952e654b352e64d2f7d24cc5a0acca65d65d359c2853a4553525e3640ffa","source":"Yahoo"}],"sentiment":"neutral"},"AAOI":{"articles":[{"headline":"Applied Optoelectronics Falls 4% as It Sets a Shareholder Vote to Raise Its Authorized Share Count, Extending a 31% Monthly Slide","url":"https://finnhub.io/api/news?id=a795861584f57670ca4a0cb0dca8522490553fd45b60b81ef8502f92db0e34c2","source":"Yahoo"},{"headline":"Broadcom, Marvell Can’t Keep Up With Demand for Key AI Chips, Leaving Some Buyers Waiting Up to 2 Years","url":"https://finnhub.io/api/news?id=0ec1797b3316ef67bf2d79137047b0eef12a26fbd4152cb62c6db447e3f7b2cc","source":"Yahoo"},{"headline":"Applied Optoelectronics Is Down 30% in a Month. What Will It Take to Get AAOI Stock Back to $42?","url":"https://finnhub.io/api/news?id=211ae4ac1ce4f188cac865d55c7cbf69728af2bffb6f9f274d2b56910ea85413","source":"Yahoo"}],"sentiment":"negative"},"MRVL":{"articles":[{"headline":"Broadcom (AVGO) Customers Face Up To Two Year Waits For AI Chips","url":"https://finnhub.io/api/news?id=fc2aa58ab83f4198e50e356ff5656b7bacba1b0e5df2de79e6b79494d50cfd03","source":"Yahoo"},{"headline":"This Technology Stock Could Be Approaching a Major Turning Point","url":"https://finnhub.io/api/news?id=735d1860eff9d75bc7ab971b4caa851ca85ab5fd2893149a8907c8ade7643d70","source":"Yahoo"},{"headline":"Prediction: This Tiny AI Infrastructure Stock Could Be a Big Winner in 2027","url":"https://finnhub.io/api/news?id=63ed0ce71001159fa2a457fc0390bb698c99037921cd55df5fd884a5ecc7bea0","source":"Yahoo"}],"sentiment":"neutral"}};
+const NEWS={"NVDA":{"articles":[{"headline":"AMD Was an $11 Stock 10 Years Ago. Here’s What a $1,000 Investment Became","url":"https://finnhub.io/api/news?id=54a7555163f1f1ddbd2f1a1db2be9a4fe95f438019d419f3d20632c11208be39","source":"Yahoo"},{"headline":"Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027","url":"https://finnhub.io/api/news?id=a8b1c680c5151e8455ee01b4db1e1bb3389ef7539a63ca66e81799a52cd02279","source":"Yahoo"},{"headline":"Warning for Nvidia Investors: “Not a Single Analyst” Has Cut Its 2028 Revenue Forecast, per Cameron Dawson","url":"https://finnhub.io/api/news?id=ac3a6d49ec3d7edb5b20058fefd7d20a0d2f00b97ade580d4b1e4071cd7dd560","source":"Yahoo"}],"sentiment":"negative"},"AMZN":{"articles":[{"headline":"1 Reason to Buy Amazon Stock for the New Year","url":"https://finnhub.io/api/news?id=387376002d6363dbf94f63cb908434c3080e8e57e674320a0e05733fa2d6df94","source":"Yahoo"},{"headline":"The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027","url":"https://finnhub.io/api/news?id=6e97db5bccdaca91be6dadad9e714448572ad36406df693e873a17709c540333","source":"Yahoo"},{"headline":"Here Comes 2027: Analysts Choose 3 Top Picks for the New Year","url":"https://finnhub.io/api/news?id=46ce6580d90d61a74790d6efda88ed9d835ee568b7b1dedbf0787a33edf55ad2","source":"Yahoo"}],"sentiment":"neutral"},"VRT":{"articles":[{"headline":"This 1 Power Stock Has Beaten Nvidia Since 2021 and Just Had Its 8th Straight Up Year","url":"https://finnhub.io/api/news?id=82c571fafaf9945d3804379b4381f81a6eced4a8212030b7141ce4c85c9be955","source":"Yahoo"},{"headline":"Billionaire Daniel Sundheim’s Firm Increased Its Stake in This Little-Known AI Cooling Stock by 1,909%","url":"https://finnhub.io/api/news?id=d9e5db383e2166aaab42b1b8ef571d827d5e48b8638c063545ad10604a545c81","source":"Yahoo"},{"headline":"Honeywell Technologies vs. Vertiv: Which Industrial Tech Stock Is a Better Buy for 2027?","url":"https://finnhub.io/api/news?id=cd0d0896042a0c8e2c79edc488042b6041862ef077636188083bdbc18617d53f","source":"Yahoo"}],"sentiment":"positive"},"MU":{"articles":[{"headline":"Micron’s $250 Billion US Build “Will Create 90,000 Plus Jobs,” Says Its CEO. Washington Has Reason to Protect Its Margins","url":"https://finnhub.io/api/news?id=97884bd106625e10c8dce5114bddaea086455282b218a65cf3938970faf6172e","source":"Yahoo"},{"headline":"The Best Growth Stocks to Buy in 2027 With $1,000","url":"https://finnhub.io/api/news?id=735461132cc01112d271b4384af57c1e5d5d84f6213bc14b0f3561f160a9ffb7","source":"Yahoo"},{"headline":"Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There","url":"https://finnhub.io/api/news?id=3fd599fbbbbab7554d6a4ede62c389f40e48f31a6fff760c729b40f0bad0583a","source":"Yahoo"}],"sentiment":"neutral"},"NBIS":{"articles":[{"headline":"“Big Short” Steve Eisman Warned CoreWeave Could Go Bankrupt—Brad Gerstner Just Called It “Too Cheap to Ignore”","url":"https://finnhub.io/api/news?id=faf970ecf9515466e1c9f6cd54065346edaf33ae67e9ec5dbb04cf472eef904d","source":"Yahoo"},{"headline":"Is Nebius Group (NBIS) Undervalued Following Its Sharp Slide And Ongoing Funding Questions?","url":"https://finnhub.io/api/news?id=3022db57a4bd576a143436a691ad7d7fe71b749137ca2cba3cdb07a87733ce4f","source":"Yahoo"},{"headline":"Sharon AI Landed a $920 Million Deal and Oaktree Money. Why Is the Stock Down?","url":"https://finnhub.io/api/news?id=df93d328fd2ead4413613b3c5f398b2f89e4698d933204fd08a32b8454468292","source":"Yahoo"}],"sentiment":"neutral"},"MSFT":{"articles":[{"headline":"Steve Ballmer Was 24 in 1980 When He Told His Parents He Was Leaving Stanford for a Software Company. His Father Asked What Software Was. His Microsoft Stake Is Now Worth About $150 Billion","url":"https://finnhub.io/api/news?id=a36d5feea77a7fa938bd20d30773f446eac556f340ba0498c525e5acc4a9e439","source":"Yahoo"},{"headline":"The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027","url":"https://finnhub.io/api/news?id=6e97db5bccdaca91be6dadad9e714448572ad36406df693e873a17709c540333","source":"Yahoo"},{"headline":"How Much Risk is AI Market Concentration Posing?","url":"https://finnhub.io/api/news?id=43d1332dd7fad304709fc140df610eba07588d993a3004f4153b213e0a966562","source":"Yahoo"}],"sentiment":"neutral"},"CRWD":{"articles":[{"headline":"Billionaire Bill Ackman Warns of a ‘Massive’ Cybersecurity Threat and These 2 Stocks Could Benefit","url":"https://finnhub.io/api/news?id=8ad1b0ead90cb079eaa36fcc0c6b744388dbcf8ed300613a638cfdda681fea7d","source":"Yahoo"},{"headline":"Rubrik Stock Nearly Quadrupled From Its Low. Time to Take Profits?","url":"https://finnhub.io/api/news?id=494677917a77703adbd52aef620d212160a3a949bf6fd2c1799b0398f457cc00","source":"Yahoo"},{"headline":"The Nasdaq-100 Just Dumped CoreWeave And Smart Money Quietly Rotated Into Profitable AI Software Instead","url":"https://finnhub.io/api/news?id=0bd2b6e1b7a0d20012f760cf18d76b4d9d47e267b3b6a923b9e19ce0a233dab3","source":"Yahoo"}],"sentiment":"neutral"},"COHR":{"articles":[{"headline":"Coherent (COHR) Dropped, So What Is Driving Attention Now?","url":"https://finnhub.io/api/news?id=82e7bc793350a625ffdee53e8d6840876d7391050b3ca754cef3fa7a3db72d90","source":"Yahoo"},{"headline":"Coherent Is Betting $601 Million on a Chinese Supplier for Its AI Lasers","url":"https://finnhub.io/api/news?id=7aa2a0afd01a7639afac448375653c1f44d754a654e48daa63f2876a8500f5c8","source":"Yahoo"},{"headline":"Applied Optoelectronics Falls 4% as It Sets a Shareholder Vote to Raise Its Authorized Share Count, Extending a 31% Monthly Slide","url":"https://finnhub.io/api/news?id=a795861584f57670ca4a0cb0dca8522490553fd45b60b81ef8502f92db0e34c2","source":"Yahoo"}],"sentiment":"negative"},"PENG":{"articles":[{"headline":"Three growth stocks to watch in 2027","url":"https://finnhub.io/api/news?id=50a5af98b648eff5e290d51b113ec0673ca4a8d702f117b3f3ff98c6c37a9da4","source":"Yahoo"},{"headline":"Penguin Solutions Q1 Preview: Undervalued Nvidia Partner With Strong Backlogs","url":"https://finnhub.io/api/news?id=ae8ed4b830b2549951272fc7ed95a920f8f2405a49e49daeb59d5631b48cf9b2","source":"SeekingAlpha"},{"headline":"Penguin Solutions (PENG): Revenue Up 68% and a 104% Upside Target, Tied to the Memory Cycle","url":"https://finnhub.io/api/news?id=02ebc5c4383d70e734912edc29a1d151707a8ca1aa04237b188f0df64003e65d","source":"Yahoo"}],"sentiment":"neutral"},"AVGO":{"articles":[{"headline":"Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There","url":"https://finnhub.io/api/news?id=3fd599fbbbbab7554d6a4ede62c389f40e48f31a6fff760c729b40f0bad0583a","source":"Yahoo"},{"headline":"Oracle and Broadcom line up $15.7 billion bet on OpenAI","url":"https://finnhub.io/api/news?id=ce07b164c8ebde2b691b37996785065ff113d8c7b6db45f2d1fb03f663bb6a86","source":"Yahoo"},{"headline":"AI Compute Is “Really a Race of Two,” Nvidia and Broadcom, per Gil Luria. So Where Does That Leave AMD?","url":"https://finnhub.io/api/news?id=7cefb83e1d3a28176f6580f5d69314a764b9cd6bb8cd9cc8e203e6ed0c33beef","source":"Yahoo"}],"sentiment":"neutral"},"APLD":{"articles":[{"headline":"Oracle Has Fallen 43% in a Year. What Will It Take to Get Back to $195?","url":"https://finnhub.io/api/news?id=f9d3e24a3d084137c76f8c421ce7ae12ce6bdc7ec236506a81c4b78dc0825eea","source":"Yahoo"},{"headline":"The Russell 1,000's Biggest Winners And Losers Of 2026","url":"https://finnhub.io/api/news?id=8bc573f18d907832fbc8adecea0ed7bea9cab884a789fbb733b49d0652352c31","source":"SeekingAlpha"},{"headline":"Why Applied Digital's Real Test Is In January","url":"https://finnhub.io/api/news?id=266ee78019bb83abc25af3fb01ae6837d8c49173665d357df022d3a251fb9d28","source":"Yahoo"}],"sentiment":"negative"},"AAOI":{"articles":[{"headline":"Applied Optoelectronics Falls 4% as It Sets a Shareholder Vote to Raise Its Authorized Share Count, Extending a 31% Monthly Slide","url":"https://finnhub.io/api/news?id=a795861584f57670ca4a0cb0dca8522490553fd45b60b81ef8502f92db0e34c2","source":"Yahoo"},{"headline":"Broadcom, Marvell Can’t Keep Up With Demand for Key AI Chips, Leaving Some Buyers Waiting Up to 2 Years","url":"https://finnhub.io/api/news?id=0ec1797b3316ef67bf2d79137047b0eef12a26fbd4152cb62c6db447e3f7b2cc","source":"Yahoo"},{"headline":"Applied Optoelectronics Is Down 30% in a Month. What Will It Take to Get AAOI Stock Back to $42?","url":"https://finnhub.io/api/news?id=211ae4ac1ce4f188cac865d55c7cbf69728af2bffb6f9f274d2b56910ea85413","source":"Yahoo"}],"sentiment":"negative"},"MRVL":{"articles":[{"headline":"Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There","url":"https://finnhub.io/api/news?id=3fd599fbbbbab7554d6a4ede62c389f40e48f31a6fff760c729b40f0bad0583a","source":"Yahoo"},{"headline":"Astera Labs Is Down 12% in a Month. What Will It Take to Get ALAB Stock Back to $210?","url":"https://finnhub.io/api/news?id=d4307525d1ed51491ffb23f7d7f77d63b0086da31f7d48d08c6b790450fb13ae","source":"Yahoo"},{"headline":"Is Trending Stock Marvell Technology, Inc. (MRVL) a Buy Now?","url":"https://finnhub.io/api/news?id=488dacb1c6f51dc68c424e91389e0b9f321d8bab0f0deba2a43bbd30532edfc7","source":"Yahoo"}],"sentiment":"neutral"}};
 // All trades from trade report excel
 const TRADES=[
   {date:"2026-01-08",sym:"LMT",side:"buy",qty:1.000000000,price:531.2400},
